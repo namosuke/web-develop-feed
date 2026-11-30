@@ -5,12 +5,20 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:01:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:10:51 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供</title>
+      <link>https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html</link>
+      <guid isPermaLink="true">https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:42:24 GMT</pubDate>
+      <description>MCPに新機能「Skills over MCP」がβ版として追加された。AIエージェントがMCPサーバからスキルを読み込めるようになり、常に最新のスキルを使えるうえ、必要なときだけ読み込むためコンテキストも節約できる。ClaudeおよびClaude CodeのPro、Max、Ultraプランではデフォルトで有効化される。</description>
+    </item>
 
     <item>
       <title>JPEG XLへようこそ</title>
