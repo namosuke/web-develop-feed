@@ -5,7 +5,7 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:03:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:12:01 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
@@ -133,11 +133,35 @@
     </item>
 
     <item>
+      <title>Apple HomeView での Safari</title>
+      <link>https://webkit.org/blog/18608/safari-on-apple-homeview/</link>
+      <guid isPermaLink="true">https://webkit.org/blog/18608/safari-on-apple-homeview/</guid>
+      <pubDate>Mon, 23 Nov 2026 13:12:50 GMT</pubDate>
+      <description>Safari がまったく新しいプラットフォーム「Apple HomeView」で動き始めたことを伝える記事。</description>
+    </item>
+
+    <item>
       <title>エージェントが作り、エージェントが使う Vercel の UI SDK</title>
       <link>https://azukiazusa.dev/blog/ui-sdk-agent-ready-behaviors</link>
       <guid isPermaLink="true">https://azukiazusa.dev/blog/ui-sdk-agent-ready-behaviors</guid>
       <pubDate>Mon, 23 Nov 2026 13:11:02 GMT</pubDate>
       <description>Vercel Labs が公開した UI SDK は、キーボード操作やフォーカス、ARIA などの振る舞いをフレームワーク非依存で提供するヘッドレス UI ライブラリ。AI エージェントをコンポーネントの作り手と UI の使い手の両方として扱う点が特徴で、記事では Claude Code にトランスファーリストを作らせ、エージェントブリッジから操作するまでを確認している。</description>
+    </item>
+
+    <item>
+      <title>3DでのデザインをFigmaでネイティブに行い、直接コードにリリース</title>
+      <link>https://www.figma.com/ja-jp/release-notes/?title=%2Fja-jpdesign-in-3d-natively-in-figma-and-ship-directly-to-code</link>
+      <guid isPermaLink="true">https://www.figma.com/ja-jp/release-notes/?title=%2Fja-jpdesign-in-3d-natively-in-figma-and-ship-directly-to-code</guid>
+      <pubDate>Mon, 23 Nov 2026 12:37:10 GMT</pubDate>
+      <description>Figmaの3Dトランスフォームで、キャンバス上でオブジェクトをXYZ軸に回転させ、そのままコードにリリースできる新エフェクト。</description>
+    </item>
+
+    <item>
+      <title>核融合データの正しい隠し方</title>
+      <link>https://blog.jxck.io/entries/2026-11-11/vivant.html</link>
+      <guid isPermaLink="true">https://blog.jxck.io/entries/2026-11-11/vivant.html</guid>
+      <pubDate>Mon, 23 Nov 2026 12:08:14 GMT</pubDate>
+      <description>ドラマ『VIVANT』の核融合データをめぐる隠匿シーンを題材に、デジタルデータの長期保存と秘密の守り方を検証する。microSDを鍾乳石に隠す方法の問題点を指摘し、データをAES-256-GCMで暗号化して分散保存し、32バイトの鍵だけを別に守る設計を提案する。</description>
     </item>
 
     <item>
