@@ -5,12 +5,28 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:12:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:01:25 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>Verifiable Credentials による個人情報収集の最小化</title>
+      <link>https://blog.jxck.io/entries/2026-11-27/verifiable-credentials.html</link>
+      <guid isPermaLink="true">https://blog.jxck.io/entries/2026-11-27/verifiable-credentials.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:33:35 GMT</pubDate>
+      <description>マイナンバーカードやJPKIによる本人確認が進む中、確認に必要な情報だけを渡す仕組みとしてVerifiable Credentialsを解説する記事。年齢確認なら生年月日そのものではなく「18歳以上か」という真偽だけを示せばよく、署名付きハッシュによる選択的開示（Selective Disclosure）の仕組みを、mdocの具体例とともに説明する。</description>
+    </item>
+
+    <item>
+      <title>エージェントのセッションをデバイス間で続ける Agent Host Protocol</title>
+      <link>https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices</link>
+      <guid isPermaLink="true">https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices</guid>
+      <pubDate>Wed, 02 Dec 2026 00:30:21 GMT</pubDate>
+      <description>エージェントのセッションをエディタやアプリ、スマホ、クラウドをまたいで続けられるようにするオープンなプロトコル「Agent Host Protocol」の設計と実装。VS Code で生まれ、GitHub 全体に採用されている。</description>
+    </item>
 
     <item>
       <title>テスト自動化の先、テスト自律化に向けて (Matsu)</title>
