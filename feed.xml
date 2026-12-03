@@ -5,7 +5,7 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:56:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:58:06 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
@@ -249,7 +249,7 @@
       <link>https://www.figma.com/ja-jp/release-notes/?title=%2Fja-jpselect-objects-even-faster-with-figmas-ai-image-editing-tools</link>
       <guid isPermaLink="true">https://www.figma.com/ja-jp/release-notes/?title=%2Fja-jpselect-objects-even-faster-with-figmas-ai-image-editing-tools</guid>
       <pubDate>Sun, 22 Nov 2026 16:18:27 GMT</pubDate>
-      <description>FigmaのAI画像編集ツール「領域を選択」で、画像内のオブジェクトをクリックするだけで選択・分離・消去できるようになった。手でトレースする必要がなくなる。macOSデスクトップアプリのみで利用可能。</description>
+      <description>AI画像編集ツール「領域を選択」で、画像内のオブジェクトをクリックするだけで選択・分離・消去できるようになった。手でトレースする必要がなくなる。macOSデスクトップアプリのみで利用可能。</description>
     </item>
 
     <item>
