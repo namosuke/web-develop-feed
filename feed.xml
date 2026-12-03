@@ -5,12 +5,36 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:01:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:56:37 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>TypeScript 製プロパティベーステストフレームワーク fast-check 入門</title>
+      <link>https://azukiazusa.dev/blog/fast-check-property-based-testing</link>
+      <guid isPermaLink="true">https://azukiazusa.dev/blog/fast-check-property-based-testing</guid>
+      <pubDate>Thu, 03 Dec 2026 00:36:28 GMT</pubDate>
+      <description>AIエージェントによるコード生成が一般化するなか、具体的な入出力例ではなく「満たすべき性質」で検証するプロパティベーステストが再注目されている。TypeScript製のfast-checkとVitestを使い、プロパティベーステストの基本的な使い方を紹介する。</description>
+    </item>
+
+    <item>
+      <title>次世代 Web カンファレンス 2027 開催告知</title>
+      <link>https://blog.jxck.io/entries/2026-11-30/next-web-conf-2027.html</link>
+      <guid isPermaLink="true">https://blog.jxck.io/entries/2026-11-30/next-web-conf-2027.html</guid>
+      <pubDate>Wed, 02 Dec 2026 13:55:56 GMT</pubDate>
+      <description>2027年6月19日（土）に第4回「次世代 Web カンファレンス」を開催する告知。会場はサイボウズ、参加費は無料で、配信・アーカイブ・懇親会はない。</description>
+    </item>
+
+    <item>
+      <title>ブラウザのタブをコンテナランタイムに</title>
+      <link>https://realtime.jser.info/2026/11/28/browser-tabs-as-a-container-runtime-farid-zakarias-blog/</link>
+      <guid isPermaLink="true">https://realtime.jser.info/2026/11/28/browser-tabs-as-a-container-runtime-farid-zakarias-blog/</guid>
+      <pubDate>Wed, 02 Dec 2026 13:45:28 GMT</pubDate>
+      <description>Chromiumのタブでコンテナを実行するOCIランタイム「tabc」の紹介。WebAssemblyにコンパイルしたLinuxカーネル「unkernel」を使い、MacではハイパーバイザーやLinux VMなしでdocker runが動く。起動は1秒未満だが、アイドル時のメモリ消費は約540MiBと大きい。</description>
+    </item>
 
     <item>
       <title>Verifiable Credentials による個人情報収集の最小化</title>
