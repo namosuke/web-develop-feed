@@ -5,12 +5,60 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:58:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:02:28 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>AWS、多数のDuckDBによる大規模分散処理「DuckDB Scales」を発表</title>
+      <link>https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</link>
+      <guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:44:41 GMT</pubDate>
+      <description>数十〜数千の DuckDB でペタバイト級データを分散処理する「DuckDB Scales」を発表。プラグインとして提供され、既存のクエリがそのまま動く。2027年上半期にオープンソースで提供予定。</description>
+    </item>
+
+    <item>
+      <title>「何req/s耐えた」で終わらせない — 事業の成長とつなげる負荷テスト / YAPC::Tokyo2026 (zosokh)</title>
+      <link>https://speakerdeck.com/kazatohiei/yapc-tokyo-2026-loadtest</link>
+      <guid isPermaLink="true">https://speakerdeck.com/kazatohiei/yapc-tokyo-2026-loadtest</guid>
+      <pubDate>Fri, 04 Dec 2026 00:41:14 GMT</pubDate>
+      <description>Kyash の SRE による負荷テストの実践。事業計画が想定する成長にシステムが耐えられるかを問いに、シナリオ選定、テストデータの準備、打ち切りの条件、結果の伝え方まで、意思決定のポイントを5つに整理して解説する。</description>
+    </item>
+
+    <item>
+      <title>Effect ベースの UI ライブラリ Effect UI を試してみる</title>
+      <link>https://azukiazusa.dev/blog/try-effect-ui</link>
+      <guid isPermaLink="true">https://azukiazusa.dev/blog/try-effect-ui</guid>
+      <pubDate>Fri, 04 Dec 2026 00:35:44 GMT</pubDate>
+      <description>Effect と Elm Architecture を組み合わせた TypeScript 製 UI ライブラリ「Effect UI」を、タスク管理アプリを作りながら試す記事。Model・Message・update・view による状態遷移、Command と Layer を使った非同期処理、ヘッドレス UI の Dialog、ブラウザ不要のテストハーネスによる検証までを扱う。</description>
+    </item>
+
+    <item>
+      <title>Node.js セキュリティリリース予告（12月9日、26.x / 24.x / 22.x）</title>
+      <link>https://nodejs.org/en/blog/vulnerability/december-2026-security-releases</link>
+      <guid isPermaLink="true">https://nodejs.org/en/blog/vulnerability/december-2026-security-releases</guid>
+      <pubDate>Fri, 04 Dec 2026 00:33:06 GMT</pubDate>
+      <description>12月9日（水）に 26.x、24.x、22.x のセキュリティリリースを予定しているという予告。修正される脆弱性のうち最も深刻なものは HIGH で、3ラインとも HIGH が最高深刻度。EOL バージョンも影響を受けるため、最新版への更新が呼びかけられている。</description>
+    </item>
+
+    <item>
+      <title>Next.js、12月のセキュリティリリースを予告</title>
+      <link>https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026</link>
+      <guid isPermaLink="true">https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026</guid>
+      <pubDate>Fri, 04 Dec 2026 00:32:20 GMT</pubDate>
+      <description>12月15日に定例のセキュリティリリースを実施予定。高8件・中1件・低1件の脆弱性に対応する。パッチは 16.5.x ラインでの提供となり、12月2日に 16.5.0 が出る見込み。</description>
+    </item>
+
+    <item>
+      <title>Storybook 11</title>
+      <link>https://storybook.js.org/blog/storybook-11</link>
+      <guid isPermaLink="true">https://storybook.js.org/blog/storybook-11</guid>
+      <pubDate>Thu, 03 Dec 2026 12:29:03 GMT</pubDate>
+      <description>エージェント体験に注力した Storybook 11。Claude Code・Codex 向けの公式スキル、ヘッドレス CLI、型安全なストーリー、エージェント向け docgen、パッケージ 29% 縮小などを搭載。UI の変更をまとめて確認できるレビューページも追加された。</description>
+    </item>
 
     <item>
       <title>TypeScript 製プロパティベーステストフレームワーク fast-check 入門</title>
