@@ -5,12 +5,20 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:57:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:57:24 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>AWS、「DuckDB SQL」を共通のデータ分析言語に採用</title>
+      <link>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</link>
+      <guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</guid>
+      <pubDate>Sun, 06 Dec 2026 02:46:01 GMT</pubDate>
+      <description>AWS が DuckDB SQL を Athena・EMR・Redshift などで共通のクエリ言語に採用する。Athena では DuckDB 採用により最大2倍速、100GB超の処理で最大50%のコスト削減。DuckDB はオープンソースのまま、DuckLabs のチームが開発を主導し続ける。</description>
+    </item>
 
     <item>
       <title>AWS、多数のDuckDBによる大規模分散処理「DuckDB Scales」を発表</title>
