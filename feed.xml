@@ -5,12 +5,44 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:57:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:55:38 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>TanStack Oracles を発表</title>
+      <link>https://tanstack.com/blog/introducing-tanstack-oracles</link>
+      <guid isPermaLink="true">https://tanstack.com/blog/introducing-tanstack-oracles</guid>
+      <pubDate>Sun, 06 Dec 2026 14:22:32 GMT</pubDate>
+      <description>ソフトウェアのあるべき振る舞いを定義し、実際の実装がその要件を満たすか検証するフレームワーク「TanStack Oracles」の早期プレビューを発表した。コーディングエージェントがバグを見つけ、独立したモデルと実装を比較し、検証を改善するのに役立つ。</description>
+    </item>
+
+    <item>
+      <title>Next.jsにネイティブ言語対応、GoのRoute Handlerが実験的に登場</title>
+      <link>https://nextjs.org/blog/native-languages-in-nextjs</link>
+      <guid isPermaLink="true">https://nextjs.org/blog/native-languages-in-nextjs</guid>
+      <pubDate>Sun, 06 Dec 2026 13:55:33 GMT</pubDate>
+      <description>Next.js 16.5で、TypeScriptとJavaScript、Node.jsだけだったNext.jsに実験的なネイティブ言語対応が加わった。Goで書くroute.goと、next startサーバーをGoで書き換える第一段階が導入される。計測ではroute.tsと比べてCPU時間が81%減、Go製サーバー経由ではスループットが4.3倍とされている。</description>
+    </item>
+
+    <item>
+      <title>Next.js 16.5</title>
+      <link>https://nextjs.org/blog/next-16-5</link>
+      <guid isPermaLink="true">https://nextjs.org/blog/next-16-5</guid>
+      <pubDate>Sun, 06 Dec 2026 13:54:23 GMT</pubDate>
+      <description>Turbopackのビルドが大幅に高速化され、コールドコンパイルは約4.2倍、フルビルドは約2倍になった。「use cache: remote」のキャッシュをデプロイをまたいで再利用できるようになり、next build --analyzeでのバンドルレポート生成や、リンク単位のナビゲーションプリフェッチ、実験的なGo Route Handlerも加わった。</description>
+    </item>
+
+    <item>
+      <title>AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ</title>
+      <link>https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html</link>
+      <guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html</guid>
+      <pubDate>Sun, 06 Dec 2026 13:52:21 GMT</pubDate>
+      <description>AWS re:Invent 2026のCEOキーノートで、AWSとOpenAIの協業が発表された。顧客のコードベースに向き合い本番稼働まで支援するForward Deployed Engineeringを共同で展開し、OpenAIのサイバー向けAIモデルを本家と同日にAWS Bedrockへ提供する。対象顧客には最大2500万ドルのAWSクレジットも用意される。</description>
+    </item>
 
     <item>
       <title>AWS、「DuckDB SQL」を共通のデータ分析言語に採用</title>
@@ -229,7 +261,7 @@
     </item>
 
     <item>
-      <title>Apple HomeView</title>
+      <title>Apple HomeView での Safari</title>
       <link>https://webkit.org/blog/18608/safari-on-apple-homeview/</link>
       <guid isPermaLink="true">https://webkit.org/blog/18608/safari-on-apple-homeview/</guid>
       <pubDate>Mon, 23 Nov 2026 13:12:50 GMT</pubDate>
