@@ -5,12 +5,28 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:55:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:55:44 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ</title>
+      <link>https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</link>
+      <guid isPermaLink="true">https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:38:31 GMT</pubDate>
+      <description>AWS が、顧客のデータセンターに AI 基盤を構築する「AWS AI Factories」で OpenAI と Anthropic の AI モデルへの対応を発表した。社内のデータセンターで Claude や ChatGPT を利用できるようになる。</description>
+    </item>
+
+    <item>
+      <title>枠線の形を自在に変える! CSS border-shapeプロパティ入門</title>
+      <link>https://ics.media/entry/261204/?utm_source=atom&amp;utm_medium=referral&amp;utm_campaign=feed</link>
+      <guid isPermaLink="true">https://ics.media/entry/261204/?utm_source=atom&amp;utm_medium=referral&amp;utm_campaign=feed</guid>
+      <pubDate>Wed, 09 Dec 2026 00:36:05 GMT</pubDate>
+      <description>CSS の border-shape プロパティで要素の枠線を円・多角形・直線と曲線を組み合わせた図形にできる入門記事。切り抜き・枠線・影の指定を1つの要素にまとめられ、六角形の写真、フキダシの三角つまみ、斜めの辺に沿ったフォーカスリング、2つの図形で太さの異なる枠を作るビューファインダーの作例を紹介する。Chrome・Edge 147以上で利用可能。</description>
+    </item>
 
     <item>
       <title>TanStack Oracles を発表</title>
