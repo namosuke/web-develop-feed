@@ -5,12 +5,20 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:55:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:56:34 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>text-overflowに文字列を指定する：切り捨てテキストの勝利</title>
+      <link>https://css-tricks.com/css-text-overflow-strings/</link>
+      <guid isPermaLink="true">https://css-tricks.com/css-text-overflow-strings/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:37:14 GMT</pubDate>
+      <description>Chrome 157でtext-overflowに文字列の指定が実装され、Firefox（2011年から対応）とSafari 27.3 Betaに続いて全ブラウザで使える見通しになった。省略記号「…」の代わりに「—」や「[…]」など任意の文字列で切り捨てを示せ、スクロール可能な要素では両端に異なる文字列を付けられる2値構文もある。今後はフェードで切り捨てるfade()の仕様化も進んでいる。</description>
+    </item>
 
     <item>
       <title>「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ</title>
