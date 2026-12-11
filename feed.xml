@@ -5,12 +5,20 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:56:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:55:54 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>Developers Summit（デブサミ）2027</title>
+      <link>https://japanconf.com/ja/events/developers-summit-2027/</link>
+      <guid isPermaLink="true">https://japanconf.com/ja/events/developers-summit-2027/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:02:13 GMT</pubDate>
+      <description>2027年2月17日（水）〜19日（金）開催。2003年から続くITエンジニア向けカンファレンス。翔泳社CodeZine主催で参加無料、第一線の実践者が例年登壇する。</description>
+    </item>
 
     <item>
       <title>text-overflowに文字列を指定する：切り捨てテキストの勝利</title>
