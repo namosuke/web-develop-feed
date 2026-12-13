@@ -5,12 +5,20 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:55:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:56:16 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>CSS Wrapped 2026：2026年にChromeへ届いた33の新機能</title>
+      <link>https://developer.chrome.com/blog/css-wrapped-2026</link>
+      <guid isPermaLink="true">https://developer.chrome.com/blog/css-wrapped-2026</guid>
+      <pubDate>Sun, 13 Dec 2026 06:44:58 GMT</pubDate>
+      <description>2026年に Chrome に届いた CSS・HTML・UI の新機能をまとめた年次企画の第4弾。基礎的な UI コンポーネント、動的なインタラクション、レイアウトとタイポグラフィ、CSS の生産性、次世代 API の5つのカテゴリで33機能を紹介し、対話的なデモサイトへ案内している。</description>
+    </item>
 
     <item>
       <title>Developers Summit（デブサミ）2027</title>
