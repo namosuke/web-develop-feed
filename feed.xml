@@ -5,12 +5,60 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 07:56:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:55:44 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>新しい gTLD の .web ドメインについて</title>
+      <link>https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html</link>
+      <guid isPermaLink="true">https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html</guid>
+      <pubDate>Sun, 13 Dec 2026 13:18:51 GMT</pubDate>
+      <description>2000年の提案から25年以上を経て、.webがgTLDに追加された。.comや.netの枯渇を受け、Verisignがそれらに次ぐ汎用ドメインとして狙うもので、商標権者向けのサンライズ期間は2026年12月10日〜2027年1月11日、一般登録は2027年4月6日から始まる。</description>
+    </item>
+
+    <item>
+      <title>2026年5月のGitHubセキュリティインシデント続報</title>
+      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+      <guid isPermaLink="true">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
+      <pubDate>Sun, 13 Dec 2026 13:10:19 GMT</pubDate>
+      <description>2026年5月のGitHubデータ流出インシデントの最終報告。攻撃者は悪意あるVS Code拡張（Nx Console）のリリース経由で従業員ラップトップからGitHub CLIのOAuthトークンを窃取し、GitHub内部リポジトリ約4,300件を複製、内部リポジトリ11件でActionsワークフローを実行してシークレットを抽出した。顧客の企業・組織・リポジトリのデータへの影響は確認されていない。</description>
+    </item>
+
+    <item>
+      <title>AI 時代の「暗号化」の危機と、急がれる PQC 移行</title>
+      <link>https://blog.jxck.io/entries/2026-12-10/ec-to-pqc.html</link>
+      <guid isPermaLink="true">https://blog.jxck.io/entries/2026-12-10/ec-to-pqc.html</guid>
+      <pubDate>Sun, 13 Dec 2026 13:05:23 GMT</pubDate>
+      <description>「AIが暗号を破った」という話題の整理。Anthropicの格子暗号研究はML-KEMに実用的な影響はなく無関係で、本命は12月2日のNSA・CISA・ONCD共同声明と、12月5日のOpenAI・Anthropic共同声明が示す「一部の暗号技術に弱点が見つかった（ML-KEMには影響なし）」という事実。これを受けGoogle・AWS・Cloudflare・Mozilla・Let’s EncryptなどがPQC移行の前倒しを相次いで表明した。</description>
+    </item>
+
+    <item>
+      <title>Jotaiで複雑なフロントエンドを構築する実践テクニック</title>
+      <link>https://ics.media/entry/261210/?utm_source=atom&amp;utm_medium=referral&amp;utm_campaign=feed</link>
+      <guid isPermaLink="true">https://ics.media/entry/261210/?utm_source=atom&amp;utm_medium=referral&amp;utm_campaign=feed</guid>
+      <pubDate>Sun, 13 Dec 2026 13:00:52 GMT</pubDate>
+      <description>Jotaiを単なるデータの置き場所ではなく、状態とロジックをAtomの依存グラフとして宣言的に定義する手段として使う実践論。基底Atomは必要最小限にして他はすべて派生Atomで導出すること、読み取りと更新アクションを分離して変更経路を限定すること、非同期Atomをunwrap()で同期化する際に古い値を返す「嘘」をグラフの末端付近に閉じ込めること、といった設計原則をショッピングカートの例で解説する。</description>
+    </item>
+
+    <item>
+      <title>gh secure：リポジトリのセキュリティ設定を2分で有効化</title>
+      <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
+      <guid isPermaLink="true">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
+      <pubDate>Sun, 13 Dec 2026 09:32:46 GMT</pubDate>
+      <description>GitHub が、公開リポジトリの中核的なセキュリティ設定を一度に有効化できる無料の CLI 拡張機能「gh secure」を紹介した。</description>
+    </item>
+
+    <item>
+      <title>大容量ファイルをブラウザで扱う： OPFSを中心としたストレージ設計で分かったこと (AkaakuHub)</title>
+      <link>https://speakerdeck.com/akaakuhub/frocache-fec-tokyo-2026-v37-with-citations</link>
+      <guid isPermaLink="true">https://speakerdeck.com/akaakuhub/frocache-fec-tokyo-2026-v37-with-citations</guid>
+      <pubDate>Sun, 13 Dec 2026 09:29:50 GMT</pubDate>
+      <description>大容量ファイルをブラウザで扱う際のストレージ設計について、OPFS を中心に得られた知見をまとめた発表。フロントエンドカンファレンス東京 2026 の登壇スライド。</description>
+    </item>
 
     <item>
       <title>CSS Wrapped 2026：2026年にChromeへ届いた33の新機能</title>
