@@ -5,12 +5,28 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:56:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:56:21 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>プルリクエストのアーティファクトがパブリックプレビューに</title>
+      <link>https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/</link>
+      <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/</guid>
+      <pubDate>Wed, 16 Dec 2026 03:44:11 GMT</pubDate>
+      <description>プルリクエストに Artifacts タブが追加され、変更に関する分析やデモなどの証拠を添付できるようになった。アーティファクトは Markdown または HTML で、特定のコミットに紐づけられる。ビジュアル比較、パフォーマンス分析、コードツアー、レビュー要約などを、REST API・GitHub CLI 拡張・MCP サーバー・Actions から公開できる。</description>
+    </item>
+
+    <item>
+      <title>Next.js 2026年12月のセキュリティリリース</title>
+      <link>https://nextjs.org/blog/december-2026-security-release</link>
+      <guid isPermaLink="true">https://nextjs.org/blog/december-2026-security-release</guid>
+      <pubDate>Wed, 16 Dec 2026 03:42:11 GMT</pubDate>
+      <description>Next.js の2026年12月セキュリティリリースとして v16.5.2（Active LTS）と v15.5.31（Maintenance LTS）が公開された。Server Action のリダイレクト連鎖によるプラットフォーム資格情報の漏えい、自動 HEAD 処理や Image Optimization に関する DoS、クロスオリジンリンクのプリフェッチ経由の XSS など、高深刻度の脆弱性が複数修正されている。あわせて、Proxy（middleware）回避は今後脆弱性ではなくバグとして扱い、認可はデータに近い場所で行うよう改めて案内されている。</description>
+    </item>
 
     <item>
       <title>Safari 27.3 の WebKit 新機能</title>
