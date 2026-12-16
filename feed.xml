@@ -5,12 +5,36 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:55:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:56:09 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>Safari 27.3 の WebKit 新機能</title>
+      <link>https://webkit.org/blog/18661/webkit-features-for-safari-27-3/</link>
+      <guid isPermaLink="true">https://webkit.org/blog/18661/webkit-features-for-safari-27-3/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:48:31 GMT</pubDate>
+      <description>Safari 27.3 がリリースされ、JavaScript の Temporal、CSS の @function・if()・attr()（全プロパティ対応）・random-item()・corner-shape、HTML の popover="hint"・closedby・interactive-widget など、新機能87件とバグ修正435件が入った。Iterator helpers、Explicit Resource Management（using）、import defer、::marker の content 対応、inherit()・ident()・calc-mix() といった CSS 関数も含まれる。ブラウザ側では Vertical Tabs や Adaptive Dark Mode も追加された。</description>
+    </item>
+
+    <item>
+      <title>Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に</title>
+      <link>https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</link>
+      <guid isPermaLink="true">https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:47:58 GMT</pubDate>
+      <description>Webサイトや Web アプリを単体アプリとしてインストールするボタンをページ内に置ける Web Install API が、11月中旬リリースの Chrome / Edge など Chromium 系ブラウザで利用可能になった。HTML に &lt;install&gt; 要素を書くのが最も簡単な実装で、JavaScript の navigator.install() で工程を細かく制御することもできる。自サイトだけでなく、ストアのような第三者サイトから指定した Web アプリのインストールを開始させることも可能。Firefox と Safari は未対応。</description>
+    </item>
+
+    <item>
+      <title>Vitest 5.2 の Seeded Tests で乱数を使ったテストを再現する</title>
+      <link>https://azukiazusa.dev/blog/vitest-5-2-seeded-tests</link>
+      <guid isPermaLink="true">https://azukiazusa.dev/blog/vitest-5-2-seeded-tests</guid>
+      <pubDate>Wed, 16 Dec 2026 00:47:11 GMT</pubDate>
+      <description>Vitest 5.2（プレリリース版 v5.2.0-beta.2）に実験的に入った Seeded Tests の解説。テスト実行全体を1つの seed で統一管理し、context.random によるランダム入力生成、repeats による複数シードでの反復検証、--replay-seed による失敗ケースの単体再現、--shrink による失敗入力の最小化、examples / seeds による回帰テストへの固定までをランナー側で一貫して扱う。seed は Math.random() や crypto を差し替える fakeRandom、フェイクタイマーの開始日時、シャッフル実行の順序までまとめて制御する。</description>
+    </item>
 
     <item>
       <title>新しい gTLD の .web ドメインについて</title>
