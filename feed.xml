@@ -5,12 +5,20 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:56:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:55:50 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>TanStack Hotkeys 1.0 がリリース</title>
+      <link>https://tanstack.com/blog/announcing-tanstack-hotkeys-v1</link>
+      <guid isPermaLink="true">https://tanstack.com/blog/announcing-tanstack-hotkeys-v1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:36:54 GMT</pubDate>
+      <description>型安全なキーボードショートカット用ライブラリ TanStack Hotkeys が 1.0 になり、API が安定した。Mod（macOS では Cmd、それ以外では Ctrl）を含むショートカット文字列に補完とコンパイル時チェックが効き、物理キー位置での指定や OS 別の既定値、複数キーのシーケンスも同じ API で扱える。キーボードレイアウトや IME、入力欄・ダイアログとの競合といった落とし穴を内蔵で処理し、スコープ、アプリ全体のショートカット一覧（チートシート）、ユーザーによる再割り当て用のレコーダー、aria-keyshortcuts 向けの整形まで揃っている。</description>
+    </item>
 
     <item>
       <title>プルリクエストのアーティファクトがパブリックプレビューに</title>
