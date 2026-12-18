@@ -5,12 +5,44 @@
     <link>https://github.com/namosuke/web-develop-feed</link>
     <description>Web開発まわりの注目記事をキュレーションしたフィード。各記事に日本語の要約が付いています。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:55:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:55:46 GMT</lastBuildDate>
     <image>
       <url>https://namosuke.github.io/web-develop-feed/icon.png</url>
       <title>Web Develop Feed</title>
       <link>https://github.com/namosuke/web-develop-feed</link>
     </image>
+
+    <item>
+      <title>Node.js 26.15.1 が JSON.parse の重大な脆弱性を修正</title>
+      <link>https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability</link>
+      <guid isPermaLink="true">https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability</guid>
+      <pubDate>Fri, 18 Dec 2026 00:41:05 GMT</pubDate>
+      <description>Node.js 26.15.1 が、26.x 系の全ての旧リリースに影響する JSON.parse() の重大なメモリ破壊脆弱性を修正した。深くネストした不正な JSON を JSON.parse() が拒否する際、Node.js 26 に同梱される V8 14.6 のパーサーが内部状態を不整合なまま残し、SyntaxError を投げた後もプロセスがメモリ破壊した状態で動き続ける。try/catch で囲んでも、フレームワークの JSON ボディパーサー経由でも影響を受ける。認証なしの攻撃者が JSON を送れる場合、プロセスのクラッシュに加え、条件が揃えば任意コード実行も実証されている。Node.js 24 と 22 は影響を受けない。27 アルファは alpha.0.4.0 で修正済み。Node.js 26 を使っている場合は 26.15.1 以降へのアップグレードが唯一の対策で、アップグレード後は全プロセスの再起動が必要。</description>
+    </item>
+
+    <item>
+      <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
+      <link>https://www.publickey1.jp/blog/26/webrailwayweb.html</link>
+      <guid isPermaLink="true">https://www.publickey1.jp/blog/26/webrailwayweb.html</guid>
+      <pubDate>Thu, 17 Dec 2026 17:12:31 GMT</pubDate>
+      <description>Railway が静的Webサイトの無料ホスティング「Railway Websites」を発表した。HTML/CSS/JavaScript をデプロイすると Railway CDN 経由で帯域幅やリクエスト数によらず無料で公開でき、Vite・Astro・Next.js・React Router・SvelteKit・Angular などのビルドにも対応する。ビルド結果を解析して静的サイトなら CDN 配信、サーバーサイドコードがあれば動的サイトとしてデプロイし、課金はコンピューティング実行時のみ。CDN は世界28拠点のベアメタルサーバー上に Rust と WebAssembly で自前構築し、DDoS 対策とポスト量子暗号対応 TLS を標準で備える。</description>
+    </item>
+
+    <item>
+      <title>Next.js、Turbopack への移行に伴い webpack サポートを廃止へ</title>
+      <link>https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack</link>
+      <guid isPermaLink="true">https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack</guid>
+      <pubDate>Thu, 17 Dec 2026 17:07:02 GMT</pubDate>
+      <description>2027年初頭に予定される Next.js 17 で webpack のサポートが削除され、バンドラーは Turbopack のみになる。Next.js 16 の本番ビルドと開発セッションの9割超がすでに Turbopack で動いており、webpack 利用の開発セッションの半数以上はカスタム設定なしだという。移行猶予として Next.js 16 LTS のサポートは通常より延長され、17 のリリース後少なくとも18か月、2028年後半まで重大なバグ修正とセキュリティ更新が提供される。移行ガイドも公開された。</description>
+    </item>
+
+    <item>
+      <title>まかすな危険？ Safariの適応型ダークモード</title>
+      <link>https://ics.media/entry/261217/?utm_source=atom&amp;utm_medium=referral&amp;utm_campaign=feed</link>
+      <guid isPermaLink="true">https://ics.media/entry/261217/?utm_source=atom&amp;utm_medium=referral&amp;utm_campaign=feed</guid>
+      <pubDate>Thu, 17 Dec 2026 17:06:12 GMT</pubDate>
+      <description>Safari 27.3 に追加された「適応型ダークモード」は、ダークモード未対応のサイトでも Safari が配色を自動で暗く変換する機能。便利な反面、写真に重ねた文字が読みにくくなる、背景画像だけ浮く、mix-blend-mode が無効化される、画像内の文字やロゴの色が周囲と合わなくなる、といった表示崩れが起きうる。自動変換を避けたい場合は color-scheme に light only、両対応なら light dark を指定する。適応型ダークモードが適用中かどうかは CSS や JavaScript からは判定できない。</description>
+    </item>
 
     <item>
       <title>TanStack Hotkeys 1.0 がリリース</title>
